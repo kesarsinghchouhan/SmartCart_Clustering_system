@@ -1,0 +1,1 @@
+<h3>SmartCart Clustering System uses machine learning techniques to group customers and products based on purchasing behavior, enabling personalized recommendations and smarter retail insights</h3>
